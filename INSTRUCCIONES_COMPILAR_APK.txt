@@ -1,0 +1,105 @@
+╔══════════════════════════════════════════════════════════════╗
+║   INSTRUCCIONES PARA COMPILAR EL APK - OPCIÓN MÁS FÁCIL     ║
+╚══════════════════════════════════════════════════════════════╝
+
+🎯 OPCIÓN 1: COMPILAR ONLINE (RECOMENDADO - MÁS FÁCIL)
+═══════════════════════════════════════════════════════════════
+
+Esta opción NO requiere instalar nada en tu PC.
+
+PASOS:
+1. Ve a GitHub.com y crea una cuenta (gratis)
+2. Crea un nuevo repositorio
+3. Sube la carpeta "android_app" completa a GitHub
+4. Ve a la pestaña "Actions" en GitHub
+5. Crea un nuevo workflow y copia el contenido de:
+   .github/workflows/build.yml
+6. Guarda y espera 20-30 minutos
+7. Descarga el APK desde "Artifacts"
+
+✅ VENTAJAS: No necesitas instalar nada, todo se hace online
+❌ DESVENTAJAS: Requiere cuenta de GitHub
+
+───────────────────────────────────────────────────────────────
+
+🎯 OPCIÓN 2: COMPILAR EN TU PC CON WSL2
+═══════════════════════════════════════════════════════════════
+
+Esta opción compila el APK directamente en tu computadora.
+
+PASOS:
+1. Instalar WSL2:
+   - Abre PowerShell como Administrador
+   - Ejecuta: wsl --install
+   - Reinicia tu computadora
+
+2. Ejecutar el compilador:
+   - Doble clic en: COMPILAR_APK.bat
+   - Espera 30-60 minutos (primera vez)
+   - El APK estará en: android_app\bin\
+
+✅ VENTAJAS: Todo local, no necesitas internet después
+❌ DESVENTAJAS: Requiere instalar WSL2 y tarda más
+
+───────────────────────────────────────────────────────────────
+
+🎯 OPCIÓN 3: USAR DOCKER (Si ya tienes Docker)
+═══════════════════════════════════════════════════════════════
+
+Si ya tienes Docker instalado:
+
+docker run -it -v "%cd%":/app kivy/buildozer buildozer android debug
+
+───────────────────────────────────────────────────────────────
+
+📱 DESPUÉS DE COMPILAR (Cualquier opción)
+═══════════════════════════════════════════════════════════════
+
+1. Transfiere el APK a tu celular Android:
+   - Por USB (modo transferencia de archivos)
+   - Por email
+   - Por Google Drive/Dropbox
+   - Por Bluetooth
+
+2. En tu celular Android:
+   - Ve a Configuración → Seguridad
+   - Habilita "Fuentes desconocidas" o "Instalar apps desconocidas"
+   
+3. Abre el archivo .apk en tu celular
+4. Toca "Instalar"
+5. Acepta los permisos cuando se soliciten
+6. ¡Listo! La app estará instalada
+
+───────────────────────────────────────────────────────────────
+
+❓ ¿CUÁL OPCIÓN ELEGIR?
+═══════════════════════════════════════════════════════════════
+
+👉 Si NO quieres instalar nada: OPCIÓN 1 (GitHub Actions)
+👉 Si quieres compilar localmente: OPCIÓN 2 (WSL2)
+👉 Si ya tienes Docker: OPCIÓN 3
+
+───────────────────────────────────────────────────────────────
+
+⚠️  NOTAS IMPORTANTES
+═══════════════════════════════════════════════════════════════
+
+- La primera compilación tarda 30-60 minutos
+- Necesitas conexión a internet para descargar dependencias
+- El APK funcionará en Android 5.0 o superior
+- No necesitas internet para usar la app después de instalarla
+
+───────────────────────────────────────────────────────────────
+
+🆘 ¿PROBLEMAS?
+═══════════════════════════════════════════════════════════════
+
+Lee los archivos:
+- README_ANDROID.md (documentación completa)
+- INSTALACION_RAPIDA.md (guía detallada)
+- COMPILAR_ONLINE.md (instrucciones para GitHub)
+
+───────────────────────────────────────────────────────────────
+
+¡ÉXITO! Tu APK estará listo para instalar en tu celular 📱✨
+

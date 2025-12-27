@@ -1,0 +1,91 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║                                                                       ║
+║        📱 GENERAR APK PARA ANDROID - INSTRUCCIONES RÁPIDAS          ║
+║                                                                       ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+🎯 OPCIÓN MÁS FÁCIL Y RÁPIDA (RECOMENDADA):
+═══════════════════════════════════════════════════════════════════════
+
+👉 COMPILAR ONLINE CON GITHUB (NO INSTALAS NADA)
+
+1. Ve a: https://github.com
+2. Crea una cuenta (gratis, 2 minutos)
+3. Crea un nuevo repositorio
+4. Sube TODA la carpeta "android_app" a GitHub
+5. Ve a la pestaña "Actions" → "New workflow"
+6. Copia el contenido del archivo: .github/workflows/build.yml
+7. Guarda y espera 20-30 minutos
+8. Descarga el APK desde "Artifacts"
+
+✅ VENTAJAS:
+   - No necesitas instalar nada en tu PC
+   - Todo se hace online
+   - GitHub es gratis
+   - Muy fácil de usar
+
+📖 Ver instrucciones detalladas en: COMPILAR_ONLINE.md
+
+───────────────────────────────────────────────────────────────────────
+
+🎯 OPCIÓN 2: COMPILAR EN TU PC
+═══════════════════════════════════════════════════════════════════════
+
+👉 REQUIERE: Windows con WSL2 instalado
+
+1. Instalar WSL2:
+   - Abre PowerShell como Administrador
+   - Ejecuta: wsl --install
+   - Reinicia tu PC
+
+2. Ejecutar:
+   - Doble clic en: COMPILAR_APK.bat
+   - Espera 30-60 minutos (primera vez)
+   - El APK estará en: bin\
+
+📖 Ver instrucciones detalladas en: INSTRUCCIONES_COMPILAR_APK.txt
+
+───────────────────────────────────────────────────────────────────────
+
+📱 DESPUÉS DE TENER EL APK:
+═══════════════════════════════════════════════════════════════════════
+
+1. Transfiere el APK a tu celular (USB, email, Drive, etc.)
+2. En tu celular: Configuración → Seguridad → "Fuentes desconocidas" ✅
+3. Abre el archivo .apk e instala
+4. Acepta permisos de almacenamiento
+5. ¡Listo para usar!
+
+───────────────────────────────────────────────────────────────────────
+
+📚 DOCUMENTACIÓN COMPLETA:
+═══════════════════════════════════════════════════════════════════════
+
+- README_ANDROID.md          → Documentación completa
+- INSTALACION_RAPIDA.md       → Guía de instalación
+- GUIA_COMPLETA_ANDROID.md    → Manual de uso
+- COMPILAR_ONLINE.md          → Compilar con GitHub
+- INSTRUCCIONES_COMPILAR_APK.txt → Instrucciones paso a paso
+
+───────────────────────────────────────────────────────────────────────
+
+⚠️  IMPORTANTE:
+═══════════════════════════════════════════════════════════════════════
+
+- La primera compilación tarda 30-60 minutos
+- Necesitas internet para compilar (descarga dependencias)
+- El APK funciona en Android 5.0 o superior
+- La app NO necesita internet para funcionar (solo para compilar)
+
+───────────────────────────────────────────────────────────────────────
+
+✅ RECOMENDACIÓN:
+═══════════════════════════════════════════════════════════════════════
+
+👉 USA LA OPCIÓN 1 (GitHub Actions) - Es la más fácil y no requiere
+   instalar nada en tu computadora.
+
+───────────────────────────────────────────────────────────────────────
+
+¡ÉXITO! Tu APK estará listo para instalar 📱✨
+
